@@ -1,7 +1,7 @@
 'use client';
 
 import { clsx } from 'clsx';
-import { Layers, Cpu, Coins, Trophy } from 'lucide-react';
+import { Layers, Cpu, Trophy } from 'lucide-react';
 import type { OpportunityCategory } from '@/data/opportunities';
 
 type FilterOption = 'all' | OpportunityCategory;
@@ -9,7 +9,6 @@ type FilterOption = 'all' | OpportunityCategory;
 const filters: { value: FilterOption; label: string; icon: typeof Layers }[] = [
   { value: 'all', label: 'All', icon: Layers },
   { value: 'tech-grant', label: 'Tech Grants', icon: Cpu },
-  { value: 'crypto-grant', label: 'Crypto Grants', icon: Coins },
   { value: 'hackathon', label: 'Hackathons', icon: Trophy },
 ];
 

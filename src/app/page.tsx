@@ -42,11 +42,11 @@ export default function Home() {
   const counts = useMemo(() => ({
     all: opportunities.length,
     'tech-grant': opportunities.filter((o) => o.category === 'tech-grant').length,
-    'crypto-grant': opportunities.filter((o) => o.category === 'crypto-grant').length,
     hackathon: opportunities.filter((o) => o.category === 'hackathon').length,
   }), []);
 
   const highFitCount = opportunities.filter((o) => o.fitLevel === 'high').length;
+  const bestOddsCount = opportunities.filter((o) => o.likelihood >= 4).length;
 
   return (
     <div className="min-h-screen bg-background">
@@ -62,7 +62,7 @@ export default function Home() {
             </h1>
           </div>
           <p className="text-muted text-base ml-[52px]">
-            Tech grants, crypto ecosystem grants, and hackathons for your projects
+            Tech grants and hackathons for your projects
           </p>
         </div>
       </header>
@@ -71,8 +71,8 @@ export default function Home() {
         {/* Stats */}
         <StatsBar
           techCount={counts['tech-grant']}
-          cryptoCount={counts['crypto-grant']}
           hackathonCount={counts.hackathon}
+          bestOddsCount={bestOddsCount}
           highFitCount={highFitCount}
         />
 

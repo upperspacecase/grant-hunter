@@ -1,19 +1,19 @@
 'use client';
 
-import { Cpu, Coins, Trophy, Sparkles } from 'lucide-react';
+import { Cpu, Trophy, Sparkles, TrendingUp } from 'lucide-react';
 
 interface StatsBarProps {
   techCount: number;
-  cryptoCount: number;
   hackathonCount: number;
+  bestOddsCount: number;
   highFitCount: number;
 }
 
-export function StatsBar({ techCount, cryptoCount, hackathonCount, highFitCount }: StatsBarProps) {
+export function StatsBar({ techCount, hackathonCount, bestOddsCount, highFitCount }: StatsBarProps) {
   const stats = [
     { label: 'Tech Grants', value: techCount, icon: Cpu, color: 'text-emerald-600', bg: 'bg-emerald-50' },
-    { label: 'Crypto Grants', value: cryptoCount, icon: Coins, color: 'text-violet-600', bg: 'bg-violet-50' },
     { label: 'Hackathons', value: hackathonCount, icon: Trophy, color: 'text-amber-600', bg: 'bg-amber-50' },
+    { label: 'Best Odds (4-5)', value: bestOddsCount, icon: TrendingUp, color: 'text-violet-600', bg: 'bg-violet-50' },
     { label: 'High Fit', value: highFitCount, icon: Sparkles, color: 'text-rose-600', bg: 'bg-rose-50' },
   ];
 
