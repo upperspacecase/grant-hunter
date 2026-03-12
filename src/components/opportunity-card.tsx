@@ -9,7 +9,6 @@ import {
   Target,
   Building2,
   Cpu,
-  Coins,
   Trophy,
   Zap,
   ChevronDown,
@@ -20,13 +19,11 @@ import { fitLevelColors, likelihoodLabels, likelihoodColors } from '@/data/oppor
 
 const categoryIcons: Record<OpportunityCategory, typeof Cpu> = {
   'tech-grant': Cpu,
-  'crypto-grant': Coins,
   'hackathon': Trophy,
 };
 
 const categoryBadgeColors: Record<OpportunityCategory, string> = {
   'tech-grant': 'bg-emerald-50 text-emerald-700 border border-emerald-200',
-  'crypto-grant': 'bg-violet-50 text-violet-700 border border-violet-200',
   'hackathon': 'bg-amber-50 text-amber-700 border border-amber-200',
 };
 
@@ -38,7 +35,6 @@ const fitLevelColorsLight: Record<string, string> = {
 
 const categoryLabelsShort: Record<OpportunityCategory, string> = {
   'tech-grant': 'Tech',
-  'crypto-grant': 'Crypto',
   'hackathon': 'Hackathon',
 };
 
